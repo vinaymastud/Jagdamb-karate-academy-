@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jagdamba Karate Academy in Deolali Camp, Nashik. Karate training, self-defence and fitness. Discipline, fitness and confidence.">
+  <meta name="theme-color" content="#090909">
+  <title>Jagdamba Karate Academy | Deolali Camp, Nashik</title>
+  <style>
+    :root { --red:#e51b23; --ink:#090909; --panel:#141414; --muted:#bdbdbd; --white:#f7f7f7; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--white); background:var(--ink); line-height:1.6; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:10; background:rgba(8,8,8,.94); border-bottom:1px solid #292929; backdrop-filter:blur(10px); }
+    .nav { min-height:76px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:800; letter-spacing:.04em; }
+    .brand img { width:54px; height:54px; object-fit:contain; border-radius:8px; }
+    .brand span { font-size:14px; line-height:1.25; }
+    nav { display:flex; align-items:center; gap:22px; font-size:14px; color:#e2e2e2; }
+    nav a:hover { color:#ff4248; }
+    .btn { display:inline-block; padding:12px 19px; background:var(--red); color:white; border-radius:5px; font-weight:700; border:1px solid var(--red); transition:.2s; }
+    .btn:hover { background:#bd1017; border-color:#bd1017; transform:translateY(-1px); }
+    .btn.outline { background:transparent; border-color:#777; }
+    .hero { min-height:620px; display:grid; align-items:center; background:radial-gradient(ellipse at 75% 45%,#351013 0%,#151010 34%,#090909 72%); border-bottom:1px solid #252525; }
+    .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; align-items:center; gap:42px; padding:66px 0; }
+    .eyebrow { color:#ff5258; text-transform:uppercase; font-weight:800; letter-spacing:.18em; font-size:12px; }
+    h1 { font-size:clamp(40px,6vw,68px); line-height:1.02; margin:14px 0 20px; letter-spacing:-.04em; }
+    h1 em { color:var(--red); font-style:normal; }
+    .lead { max-width:570px; color:#d2d2d2; font-size:18px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .hero-logo { width:min(100%,490px); justify-self:center; border-radius:12px; box-shadow:0 18px 60px #000; }
+    .strip { background:var(--red); color:white; }
+    .strip-inner { display:flex; justify-content:space-around; gap:18px; flex-wrap:wrap; padding:17px 0; font-weight:800; text-transform:uppercase; letter-spacing:.12em; font-size:13px; }
+    section { padding:82px 0; }
+    .section-kicker { color:#ff4b52; text-transform:uppercase; font-weight:800; letter-spacing:.16em; font-size:12px; }
+    h2 { font-size:clamp(29px,4vw,42px); line-height:1.15; margin:9px 0 18px; }
+    .intro { max-width:720px; color:var(--muted); }
+    .about-grid { display:grid; grid-template-columns:1fr 1fr; gap:42px; align-items:start; }
+    .panel { background:var(--panel); border:1px solid #2a2a2a; border-radius:10px; padding:27px; }
+    .credential { border-left:3px solid var(--red); padding:12px 0 12px 16px; margin:14px 0; color:#e7e7e7; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:32px; }
+    .card { background:linear-gradient(145deg,#191919,#101010); border:1px solid #303030; border-radius:10px; padding:26px; min-height:220px; }
+    .num { color:var(--red); font-weight:900; font-size:13px; letter-spacing:.12em; }
+    .card h3 { margin:12px 0 8px; font-size:21px; }
+    .card p { color:var(--muted); margin:0; }
+    .achievement { background:linear-gradient(110deg,#1c0b0d,#111); border-top:1px solid #321518; border-bottom:1px solid #321518; }
+    .achievement-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:35px; align-items:center; }
+    .award { border:1px solid #542126; background:#160d0e; border-radius:10px; padding:28px; }
+    .award strong { display:block; color:#ff5158; font-size:30px; line-height:1.2; margin-bottom:9px; }
+    .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:28px; }
+    .contact-line { padding:13px 0; border-bottom:1px solid #303030; color:#ddd; }
+    .contact-line b { display:block; color:white; }
+    footer { border-top:1px solid #292929; padding:24px 0; color:#999; font-size:13px; }
+    .foot { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+    @media(max-width:800px) {
+      nav { display:none; }
+      .hero-grid,.about-grid,.achievement-grid,.contact-grid { grid-template-columns:1fr; }
+      .hero { min-height:auto; }
+      .hero-grid { padding:52px 0; }
+      .hero-logo { width:min(82%,390px); grid-row:1; }
+      .cards { grid-template-columns:1fr; }
+      section { padding:62px 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Jagdamba Karate Academy home">
+      <img src="assets/academy-logo.webp" alt="Jagdamba Karate Academy logo">
+      <span>JAGDAMBA<br>KARATE ACADEMY</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#programs">Programs</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="https://wa.me/918983570686" target="_blank" rel="noopener">Enquire Now</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Discipline • Fitness • Confidence</div>
+        <h1>Build strength.<br><em>Build confidence.</em></h1>
+        <p class="lead">Learn karate, develop practical self-defence skills and grow stronger in a disciplined training environment at Jagdamba Karate Academy.</p>
+        <div class="actions">
+          <a class="btn" href="https://wa.me/918983570686?text=Hello%20Jagdamba%20Karate%20Academy%2C%20I%20would%20like%20to%20know%20about%20admission." target="_blank" rel="noopener">Join / Enquire on WhatsApp</a>
+          <a class="btn outline" href="#programs">Explore Training</a>
+        </div>
+      </div>
+      <img class="hero-logo" src="assets/academy-logo.webp" alt="Original Jagdamba Karate Academy emblem">
+    </div>
+  </section>
+
+  <div class="strip"><div class="wrap strip-inner"><span>Discipline</span><span>Fitness</span><span>Confidence</span><span>Respect</span></div></div>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-kicker">About the academy</div>
+        <h2>Train with purpose.<br>Grow with confidence.</h2>
+        <p class="intro">Jagdamba Karate Academy is focused on developing disciplined, confident and physically fit students through structured martial arts training. Our approach values technique, consistency, respect and personal progress.</p>
+        <p class="intro">Whether a student is beginning their karate journey or aiming to improve their skills, training is built around learning step by step in a supportive environment.</p>
+      </div>
+      <div class="panel">
+        <div class="section-kicker">Instructor profile</div>
+        <h2 style="font-size:27px">Coach & Instructor</h2>
+        <div class="credential"><b>2nd Dan Black Belt</b><br>Karate rank</div>
+        <div class="credential"><b>13+ years of experience</b><br>Karate training and instruction</div>
+        <div class="credential"><b>KIO Judge & Coach</b><br>Karate India Organisation</div>
+        <div class="credential"><b>International Silver Medal</b><br>Budokan Cup, Dubai 2024</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" style="background:#101010">
+    <div class="wrap">
+      <div class="section-kicker">Training programs</div>
+      <h2>Develop skills for life.</h2>
+      <p class="intro">Training options at Jagdamba Karate Academy.</p>
+      <div class="cards">
+        <article class="card"><div class="num">01 / KARATE</div><h3>Karate Training</h3><p>Build strong fundamentals through stances, blocks, strikes, kicks, kata, sparring and progressive skill development.</p></article>
+        <article class="card"><div class="num">02 / SELF-DEFENCE</div><h3>Self-Defence</h3><p>Develop awareness, confidence, movement and practical techniques for responding to everyday safety situations.</p></article>
+        <article class="card"><div class="num">03 / FITNESS</div><h3>Fitness & Conditioning</h3><p>Improve strength, flexibility, balance, coordination, stamina and overall physical fitness.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="achievement" id="achievements">
+    <div class="wrap achievement-grid">
+      <div>
+        <div class="section-kicker">Achievements & experience</div>
+        <h2>Commitment on and off the mat.</h2>
+        <p class="intro">Karate is a journey of discipline, learning and continuous improvement. We value participation, effort, sportsmanship and the achievements earned through dedicated practice.</p>
+      </div>
+      <div class="award">
+        <strong>International Silver Medal</strong>
+        <b>Budokan Cup • Dubai • 2024</b>
+        <p style="color:#c9c9c9;margin-bottom:0">Instructor achievement</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-kicker">Contact & admissions</div>
+      <h2>Start your training journey.</h2>
+      <p class="intro">For batch details, admissions and training enquiries, contact the academy directly on WhatsApp.</p>
+      <div class="contact-grid">
+        <div class="panel">
+          <div class="contact-line"><b>WhatsApp / Phone</b><a href="https://wa.me/918983570686" target="_blank" rel="noopener">+91 89835 70686</a></div>
+          <div class="contact-line"><b>Location</b>Deolali Camp, Nashik, Maharashtra</div>
+          <div class="contact-line"><b>Academy</b>Jagdamba Karate Academy</div>
+          <div class="actions"><a class="btn" href="https://wa.me/918983570686?text=Hello%2C%20I%20want%20to%20enquire%20about%20Jagdamba%20Karate%20Academy." target="_blank" rel="noopener">WhatsApp the Academy</a></div>
+        </div>
+        <div class="panel">
+          <div class="section-kicker">Find the area</div>
+          <h3>Visit us in Deolali Camp</h3>
+          <p style="color:#bbb">Use Google Maps to view the academy's area. The exact map pin can be added once the Google Business Profile link is provided.</p>
+          <a class="btn outline" href="https://www.google.com/maps/search/?api=1&query=Jagdamba+Karate+Academy+Deolali+Camp+Nashik" target="_blank" rel="noopener">Open Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap foot"><span>© <span id="year"></span> Jagdamba Karate Academy</span><span>Discipline • Fitness • Confidence</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
