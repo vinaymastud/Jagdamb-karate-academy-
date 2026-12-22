@@ -289,5 +289,42 @@ document.getElementById('videoGallery').innerHTML =
   ).join('');
 </script>
 
+<div id="photoViewer" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:9999;align-items:center;justify-content:center;">
+  <button onclick="closePhoto()" style="position:absolute;top:20px;right:25px;font-size:35px;color:white;background:none;border:0;cursor:pointer;">&times;</button>
+  <button onclick="changePhoto(-1)" style="position:absolute;left:15px;font-size:40px;color:white;background:none;border:0;cursor:pointer;">&#10094;</button>
+  <img id="viewerImage" style="max-width:90%;max-height:85vh;object-fit:contain;">
+  <button onclick="changePhoto(1)" style="position:absolute;right:15px;font-size:40px;color:white;background:none;border:0;cursor:pointer;">&#10095;</button>
+</div>
+
+<script>
+let currentPhoto = 0;
+const galleryImages = document.querySelectorAll('#photoGallery img');
+
+galleryImages.forEach((img, index) => {
+  img.style.cursor = 'pointer';
+  img.onclick = () => {
+    currentPhoto = index;
+    showPhoto();
+  };
+});
+
+function showPhoto() {
+  document.getElementById('viewerImage').src =
+    galleryImages[currentPhoto].src;
+  document.getElementById('photoViewer').style.display = 'flex';
+}
+
+function closePhoto() {
+  document.getElementById('photoViewer').style.display = 'none';
+}
+
+function changePhoto(direction) {
+  currentPhoto = (currentPhoto + direction + galleryImages.length)
+    % galleryImages.length;
+  showPhoto();
+}
+</script>
+</body>
+
 </body>
 </html>
