@@ -6,6 +6,41 @@
   <meta name="description" content="Jagdamba Karate Academy in Deolali Camp, Nashik. Karate training, self-defence and fitness. Discipline, fitness and confidence.">
   <meta name="theme-color" content="#090909">
   <title>Jagdamba Karate Academy | Deolali Camp, Nashik</title>
+  
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 30px;
+}
+.gallery-grid img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #333;
+  transition: transform .25s;
+}
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+.video-grid video {
+  width: 100%;
+  border-radius: 10px;
+  background: #000;
+}
+@media(max-width:700px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .gallery-grid img { height: 170px; }
+  .video-grid { grid-template-columns: 1fr; }
+}
+
   <style>
     :root { --red:#e51b23; --ink:#090909; --panel:#141414; --muted:#bdbdbd; --white:#f7f7f7; }
     * { box-sizing:border-box; }
@@ -170,6 +205,25 @@
     </div>
   </section>
 
+<section id="gallery">
+  <div class="wrap">
+    <div class="section-kicker">Our moments</div>
+    <h2>Life at Jagdamba Karate Academy</h2>
+    <p class="intro">Training, dedication, achievements and memorable moments.</p>
+
+    <div class="gallery-grid" id="photoGallery"></div>
+  </div>
+</section>
+
+<section id="videos" style="background:#101010">
+  <div class="wrap">
+    <div class="section-kicker">Watch us train</div>
+    <h2>Academy Video Gallery</h2>
+    <p class="intro">Watch our karate training and demonstrations.</p>
+    <div class="video-grid" id="videoGallery"></div>
+  </div>
+</section>
+
   <section id="contact">
     <div class="wrap">
       <div class="section-kicker">Contact & admissions</div>
@@ -200,6 +254,40 @@
 </main>
 
 <footer><div class="wrap foot"><span>© <span id="year"></span> Jagdamba Karate Academy</span><span>Discipline • Fitness • Confidence</span></div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+<script>
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+const photos = [
+  ...Array.from({length:14}, (_, i) =>
+    `WhatsApp Image 2026-12-22 at 11.43.59${i === 0 ? '' : ` (${i})`}.jpeg`
+  ),
+  'WhatsApp Image 2026-12-22 at 11.44.00.jpeg',
+  'WhatsApp Image 2026-12-22 at 11.44.00 (1).jpeg',
+  'WhatsApp Image 2026-12-22 at 11.44.00 (2).jpeg'
+];
+
+document.getElementById('photoGallery').innerHTML =
+  photos.map((photo, i) =>
+    `<img src="assets/${photo}" alt="Jagdamba Karate Academy training photo ${i+1}" loading="lazy">`
+  ).join('');
+
+const videos = [
+  'WhatsApp Video 2026-12-22 at 11.44.00.mp4',
+  'WhatsApp Video 2026-12-22 at 11.44.01.mp4',
+  'WhatsApp Video 2026-12-22 at 11.44.01 (1).mp4',
+  'WhatsApp Video 2026-12-22 at 11.44.01 (2).mp4'
+];
+
+document.getElementById('videoGallery').innerHTML =
+  videos.map(video =>
+    `<video controls preload="metadata">
+      <source src="assets/${video}" type="video/mp4">
+      Your browser does not support video playback.
+    </video>`
+  ).join('');
+</script>
+
 </body>
 </html>
